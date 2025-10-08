@@ -1,0 +1,84 @@
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #f7f9fc, #e3f2fd);
+    margin: 0;
+    color: #333;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    width: 100%;
+    background-color: #0078d7; 
+    color: white;
+    padding: 40px 20px 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin: 0 0 5px 0;
+    font-size: 2.2em;
+    text-align: center; 
+}
+
+body > p:first-of-type {
+    width: 100%;
+    background-color: #0078d7; 
+    color: white;
+    padding: 0px 20px 40px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center; 
+}
+
+/* 1️⃣ Estilo de la tarjeta */
+.tarjeta {
+    display: inline-block;
+    vertical-align: top;
+    margin: 15px 15px;
+    padding: 15px; /* relleno interno */
+    border: 1px solid #ccc; /* borde sólido */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1); /* sombra sutil */
+    border-radius: 8px; /* bordes redondeados */
+    width: 250px;
+    text-align: center;
+}
+
+/* 2️⃣ Estilo de la imagen dentro de la tarjeta */
+.tarjeta img {
+    width: 100%; /* ocupa todo el ancho */
+    border-radius: 8px; /* opcional: para que combine con la tarjeta */
+}
+
+/* 3️⃣ Estilo del nombre (h3 dentro de la tarjeta) */
+.tarjeta h3 {
+    color: #0078d7; /* cambia el color del texto del nombre */
+    margin-top: 10px;
+}
+
+/* 4️⃣ Estilo del enlace dentro de la tarjeta */
+.tarjeta a {
+    display: inline-block;
+    text-decoration: none; /* quita el subrayado */
+    background-color: #0078d7; /* color de fondo tipo botón */
+    color: white; /* color del texto */
+    padding: 8px 15px; /* espacio interno */
+    border-radius: 5px; /* bordes redondeados del botón */
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+/* efecto hover para que parezca un botón real */
+.tarjeta a:hover {
+    background-color: #005fa3;
+}
+
+/* 5️⃣ Sección inferior */
+.enlace {
+    margin-top: 30px;
+}
+
+.enlace a {
+    color: #0078d7;
+    text-decoration: none;
+}
