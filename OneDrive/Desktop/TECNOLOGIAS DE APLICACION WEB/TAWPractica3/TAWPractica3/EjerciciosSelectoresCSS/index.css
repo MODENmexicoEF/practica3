@@ -1,0 +1,46 @@
+body{
+    font-family: "OpenAI Sans", "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f6f6f9;
+    color:#222;
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+h1{
+    color: #0c4a6e;
+    margin-bottom: 40px;
+    font-size: 2.2em;
+}
+
+section.enlace{
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 300px;
+    margin: 20px auto;
+    padding:20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0,1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section.enlace.hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0,15);
+}
+
+a{
+    text-decoration: none;
+    color:white;
+    background-color: #0078d7;
+    padding: 10px 20px;
+    border-radius: 6px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+a:hover{
+    background-color: #005a9e;
+}
+
